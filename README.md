@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="MD Jobael Haque — Software Quality Assurance, Payment Operations, and Automation" width="100%" />
+</div>
+
 # MD Jobael Haque
 
 ### Software Quality Assurance | Payment Operations | Automation
