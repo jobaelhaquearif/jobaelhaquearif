@@ -39,6 +39,7 @@ I am a technology professional focused on Software Quality Assurance, Payment Op
 ### QA & Automation
 
 - [AI SQA Assignments](https://github.com/jobaelhaquearif/AI-SQA-Assignments) — Structured SQA coursework and practical exercises.
+- [QA Management — Jira + Trello (Module 14)](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) — 27 test cases, execution tracking, traceability, defect management, and release-readiness assessment.
 - [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) — Browser automation and API testing practice.
 - [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) — Postman-based testing, execution reports, and evidence.
 - [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) — Page Object Model and Playwright practice.
