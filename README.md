@@ -1,67 +1,91 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="MD Jobael Haque — Software Quality Assurance, Payment Operations, and Automation" width="100%" />
+  <img src="assets/profile-banner.svg" alt="MD Jobael Haque | Software Quality Assurance, Payment Operations and Automation" width="100%" />
 </div>
 
-# MD Jobael Haque
+<h1 align="center">MD Jobael Haque</h1>
 
-### Software Quality Assurance | Payment Operations | Automation
+<p align="center">
+  <strong>Software Quality Assurance | Payment Operations | Test Automation</strong>
+</p>
 
-**Bridging Software Quality, Fintech Operations, and Test Automation.**
-
-I am a technology professional focused on Software Quality Assurance, Payment Operations, and Automation. My interests include building reliable software, validating payment workflows, improving operational processes, and developing practical test automation solutions.
+<p align="center">
+  <a href="https://github.com/jobaelhaquearif?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore GitHub repositories" />
+  </a>
+  <a href="https://github.com/jobaelhaquearif/AI-SQA-Assignments">
+    <img src="https://img.shields.io/badge/Portfolio-SQA%20Projects-0F766E?style=for-the-badge" alt="SQA projects" />
+  </a>
+</p>
 
 ---
 
-## About Me
+## Professional Summary
 
-- Software Quality Assurance and Software Testing
-- Payment Operations and Transaction Reconciliation
-- API Testing and Functional Testing
-- UI Automation using Playwright and JavaScript
-- Test Management using Jira and Trello
-- Fintech workflow validation and operational process improvement
+Technology professional working at the intersection of **Software Quality Assurance, payment operations, and process improvement**. Focused on practical software testing, payment workflow validation, transaction reconciliation, API testing, and test automation.
 
-## Technical Skills
+I bring an operations-oriented perspective to quality engineering: understanding real-world workflows, identifying risks, validating outcomes, and documenting issues so teams can make informed decisions.
 
-| Area | Tools & Technologies |
+## Core Competencies
+
+| Domain | Focus Areas |
 |---|---|
-| Manual Testing | Test Cases, Test Scenarios, Test Execution, Bug Reporting |
-| API Testing | Postman, Newman, REST API |
-| Automation | Playwright, JavaScript, Node.js |
-| Test Management | Jira, Trello |
-| Programming | JavaScript, Python fundamentals |
-| Reporting | Excel, QA Reports, Allure |
-| Version Control | Git, GitHub |
-| Fintech Operations | Transaction Reconciliation, Settlement, Dispute Processing |
+| Quality Assurance | Test scenarios, test cases, functional testing, regression testing, defect reporting |
+| API Testing | REST APIs, Postman, request/response validation, Newman |
+| UI Automation | Playwright, JavaScript, Page Object Model |
+| Test Management | Jira, Trello, requirement traceability, execution tracking |
+| Payment Operations | Transaction reconciliation, settlement workflows, dispute processing |
+| Reporting & Tools | Excel, Allure, Git, GitHub |
 
-## Featured Projects
+## Technology Stack
 
-### QA & Automation
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-- [AI SQA Assignments](https://github.com/jobaelhaquearif/AI-SQA-Assignments) — Structured SQA coursework and practical exercises.
-- [QA Management — Jira + Trello (Module 14)](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) — 27 test cases, execution tracking, traceability, defect management, and release-readiness assessment.
-- [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) — Browser automation and API testing practice.
-- [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) — Postman-based testing, execution reports, and evidence.
-- [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) — Page Object Model and Playwright practice.
+## Featured Work
+
+### Software Quality Assurance & Automation
+
+| Project | Highlights |
+|---|---|
+| [QA Management — Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) | QA planning, 27 test cases, execution tracking, traceability, defect management, and release-readiness assessment |
+| [AI SQA Assignments](https://github.com/jobaelhaquearif/AI-SQA-Assignments) | Structured SQA learning projects and practical assignments |
+| [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | UI automation and API testing practice |
+| [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | Postman-based API testing, reports, and evidence |
+| [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | Playwright automation using the Page Object Model |
 
 ### Fintech & Payment Operations
 
-- [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform) — A simulated payment operations, reconciliation, and QA automation ecosystem.
-- [CMS Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation) — Browser-based Excel reconciliation tool.
-- [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist) — Daily operations checklist demonstration.
+| Project | Highlights |
+|---|---|
+| [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform) | Simulated payment operations, reconciliation, and QA workflows |
+| [CMS Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation) | Browser-based reconciliation utility |
+| [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist) | Operational checklist and process-control demonstration |
 
-## Current Focus
+## Current Learning Focus
 
-- Strengthening API and UI automation skills.
-- Improving test design and quality engineering practices.
-- Exploring fintech transaction validation and reconciliation workflows.
-- Building maintainable, well-documented QA projects.
+- Building maintainable Playwright automation with JavaScript.
+- Expanding API testing and automated test execution practices.
+- Improving test design, defect lifecycle management, and QA reporting.
+- Applying quality engineering concepts to fintech and payment workflows.
 
 ## Connect
 
-- **GitHub:** [@jobaelhaquearif](https://github.com/jobaelhaquearif)
+<p>
+  <a href="https://github.com/jobaelhaquearif">
+    <img src="https://img.shields.io/badge/GitHub-jobaelhaquearif-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+</p>
 
 ---
 
-*Quality is not just about finding defects; it is about building confidence in software and the processes behind it.*
-
+<p align="center">
+  <em>Quality is built through clear requirements, thoughtful testing, reliable evidence, and continuous improvement.</em>
+</p>
