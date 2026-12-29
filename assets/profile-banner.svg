@@ -15,11 +15,11 @@
  <path d="M27 58L42 73 70 42"/>
 </g>
 <text x="205" y="125" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="1.5">MD JOBAEL HAQUE</text>
-<text x="208" y="174" fill="#e2e8f0" font-family="Arial,Helvetica,sans-serif" font-size="23">Software Quality Assurance  |  Payment Operations  |  Automation</text>
+<text x="208" y="174" fill="#e2e8f0" font-family="Arial,Helvetica,sans-serif" font-size="25">QA Automation Engineer  |  API &amp; Web Testing</text>
 <rect x="208" y="195" width="720" height="3" rx="2" fill="url(#accent)"/>
-<text x="208" y="233" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="19">Bridging Software Quality, Fintech Operations, and Test Automation.</text>
+<text x="208" y="233" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="19">Reliable testing. Clear evidence. Continuous quality.</text>
 <g font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#99f6e4">
- <text x="210" y="280">SQA</text><text x="310" y="280">FINTECH</text><text x="440" y="280">AUTOMATION</text><text x="610" y="280">CONTINUOUS IMPROVEMENT</text>
+ <text x="210" y="280">PLAYWRIGHT</text><text x="360" y="280">API TESTING</text><text x="505" y="280">CI/CD</text><text x="600" y="280">QUALITY ENGINEERING</text>
 </g>
 <path d="M0 305Q250 260 500 305T1000 300T1280 285V320H0Z" fill="url(#accent)" opacity=".35"/>
 </svg>
