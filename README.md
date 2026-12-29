@@ -30,6 +30,8 @@ Technology professional working across software quality assurance, payment opera
 
 | Project | What it demonstrates |
 |---|---|
+| [ProtoShop Form Practice — QA Report](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/ProtoShop_Form_Practice) | 48 test cases across functional and non-functional requirements, Jira traceability and 16 documented defects |
+| [BolunBD — Postman API & Security Testing](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | 28 executed API/web checks, 5 security-header findings and Postman evidence |
 | [QA Management — Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) | Test planning, execution tracking, traceability, defect management and release-readiness assessment |
 | [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | POM-based UI scenarios and Postman/Newman API automation |
 | [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | Data-driven login testing with Playwright Test |
