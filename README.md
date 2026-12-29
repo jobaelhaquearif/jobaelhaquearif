@@ -3,89 +3,56 @@
 </div>
 
 <h1 align="center">MD Jobael Haque</h1>
-
+<p align="center"><strong>Software Quality Assurance | Payment Operations | Test Automation</strong></p>
 <p align="center">
-  <strong>Software Quality Assurance | Payment Operations | Test Automation</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/jobaelhaquearif?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore GitHub repositories" />
-  </a>
-  <a href="https://github.com/jobaelhaquearif/AI-SQA-Assignments">
-    <img src="https://img.shields.io/badge/Portfolio-SQA%20Projects-0F766E?style=for-the-badge" alt="SQA projects" />
-  </a>
+  <a href="https://github.com/jobaelhaquearif?tab=repositories">Explore Repositories</a> ·
+  <a href="https://github.com/jobaelhaquearif/AI-SQA-Assignments">SQA Portfolio</a>
 </p>
 
 ---
 
 ## Professional Summary
 
-Technology professional working at the intersection of **Software Quality Assurance, payment operations, and process improvement**. Focused on practical software testing, payment workflow validation, transaction reconciliation, API testing, and test automation.
-
-I bring an operations-oriented perspective to quality engineering: understanding real-world workflows, identifying risks, validating outcomes, and documenting issues so teams can make informed decisions.
+Technology professional working across software quality assurance, payment operations, and process improvement. Focused on practical test design, API validation, UI automation, defect management, and operational workflow quality.
 
 ## Core Competencies
 
-| Domain | Focus Areas |
+| Area | Focus |
 |---|---|
-| Quality Assurance | Test scenarios, test cases, functional testing, regression testing, defect reporting |
-| API Testing | REST APIs, Postman, request/response validation, Newman |
-| UI Automation | Playwright, JavaScript, Page Object Model |
-| Test Management | Jira, Trello, requirement traceability, execution tracking |
-| Payment Operations | Transaction reconciliation, settlement workflows, dispute processing |
-| Reporting & Tools | Excel, Allure, Git, GitHub |
+| Manual QA | Functional, negative, regression, smoke, sanity and exploratory testing |
+| API Testing | REST API, Postman, Newman, request/response validation |
+| UI Automation | Playwright, Selenium WebDriver, JavaScript, Page Object Model |
+| Test Management | Jira, Trello, test execution, traceability and defect lifecycle |
+| Payment Operations | Transaction reconciliation, settlement and dispute workflows |
+| Engineering Tools | Node.js, Git, GitHub, Allure, Excel |
 
-## Technology Stack
+## Featured SQA Portfolio
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-## Featured Work
-
-### Software Quality Assurance & Automation
-
-| Project | Highlights |
+| Project | What it demonstrates |
 |---|---|
-| [QA Management — Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) | QA planning, 27 test cases, execution tracking, traceability, defect management, and release-readiness assessment |
-| [AI SQA Assignments](https://github.com/jobaelhaquearif/AI-SQA-Assignments) | Structured SQA learning projects and practical assignments |
-| [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | UI automation and API testing practice |
-| [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | Postman-based API testing, reports, and evidence |
-| [Playwright POM CLI Practice](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | Playwright automation using the Page Object Model |
+| [QA Management — Jira + Trello](https://github.com/jobaelhaquearif/AI-SQA-Assignments/tree/main/Module_14) | Test planning, execution tracking, traceability, defect management and release-readiness assessment |
+| [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | POM-based UI scenarios and Postman/Newman API automation |
+| [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | Data-driven login testing with Playwright Test |
+| [AI-SQA Assignments](https://github.com/jobaelhaquearif/AI-SQA-Assignments) | Structured coursework from SQA fundamentals through Jira/Trello QA management |
+| [BolunBD — SQA Assignment](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | Additional API testing practice |
 
-### Fintech & Payment Operations
+## Additional Engineering & Fintech Projects
 
-| Project | Highlights |
-|---|---|
-| [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform) | Simulated payment operations, reconciliation, and QA workflows |
-| [CMS Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation) | Browser-based reconciliation utility |
-| [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist) | Operational checklist and process-control demonstration |
+- [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform)
+- [CMS Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation)
+- [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist)
 
-## Current Learning Focus
+## Technology
 
-- Building maintainable Playwright automation with JavaScript.
-- Expanding API testing and automated test execution practices.
-- Improving test design, defect lifecycle management, and QA reporting.
-- Applying quality engineering concepts to fintech and payment workflows.
+JavaScript · Node.js · Playwright · Selenium · Postman · Newman · Jira · Trello · Git · GitHub · Python
 
-## Connect
+## Current Focus
 
-<p>
-  <a href="https://github.com/jobaelhaquearif">
-    <img src="https://img.shields.io/badge/GitHub-jobaelhaquearif-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-</p>
+- Building maintainable automation frameworks.
+- Strengthening API and regression testing.
+- Improving test documentation, defect reporting and release-risk communication.
+- Applying quality engineering practices to fintech workflows.
 
 ---
 
-<p align="center">
-  <em>Quality is built through clear requirements, thoughtful testing, reliable evidence, and continuous improvement.</em>
-</p>
+<p align="center"><em>Reliable software is the result of clear requirements, risk-based testing, trustworthy evidence and continuous improvement.</em></p>
