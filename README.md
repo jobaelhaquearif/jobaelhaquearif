@@ -1,65 +1,68 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="MD Jobael Haque | Software Quality Assurance, Payment Operations and Automation" width="100%" />
+  <img src="assets/profile-banner.svg" alt="MD Jobael Haque | QA Automation Engineer | API & Web Testing" width="100%" />
 </div>
 
 <h1 align="center">MD Jobael Haque</h1>
-<p align="center"><strong>Software Quality Assurance | Payment Operations | Test Automation</strong></p>
+<p align="center"><strong>QA Automation Engineer | API &amp; Web Testing</strong></p>
 <p align="center">
   <a href="https://github.com/jobaelhaquearif?tab=repositories">Explore Repositories</a> ·
-  <a href="https://github.com/jobaelhaquearif/SQA-Learning-Journey-and-Practice-Portfolio">SQA Learning Portfolio</a>
+  <a href="https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation">Featured Automation Project</a> ·
+  <a href="https://github.com/jobaelhaquearif/SQA-Learning-Journey-and-Practice-Portfolio">QA Practice Portfolio</a>
 </p>
 
 ---
 
 ## Professional Summary
 
-Technology professional working across software quality assurance, payment operations, and process improvement. Focused on practical test design, API validation, UI automation, defect management, and operational workflow quality.
+Quality-focused technology professional building practical capability in web and API test automation. Interested in maintainable test architecture, risk-based test design, reliable test evidence, and continuous quality validation.
 
-I bring an operations-oriented perspective to quality engineering: understanding business workflows, identifying risk, validating outcomes, and documenting findings to support informed decisions.
+My approach combines a QA mindset with an operations perspective: understand the workflow, identify risks, validate system behaviour, document defects clearly, and communicate results with evidence.
 
 ## Core Competencies
 
-| Area | Focus |
+| Area | Tools & Focus |
 |---|---|
-| Manual QA | Functional, negative, regression, smoke, sanity and exploratory testing |
-| API Testing | REST APIs, Postman, Newman, request/response validation |
-| UI Automation | Playwright, Selenium WebDriver, JavaScript, Page Object Model |
+| Web UI Automation | Playwright, JavaScript, Page Object Model |
+| API Testing | Postman, Newman, REST request/response validation |
+| Manual QA | Functional, regression, smoke, sanity and exploratory testing |
 | Test Management | Jira, Trello, test execution, traceability and defect lifecycle |
-| Payment Operations | Transaction reconciliation, settlement and dispute workflows |
-| Engineering Tools | Node.js, Git, GitHub, Allure, Excel, Python |
+| Reporting | Allure, HTML reports, evidence-based test summaries |
+| Engineering Workflow | Node.js, npm, Git, GitHub Actions, CI/CD |
+| Domain Exposure | Fintech workflows, payment operations and reconciliation concepts |
 
-## Featured SQA & Automation Projects
+## Featured Projects
 
-| Project | What it demonstrates |
+| Project | Engineering Evidence |
 |---|---|
-| [SQA Learning Journey & Practice Portfolio](https://github.com/jobaelhaquearif/SQA-Learning-Journey-and-Practice-Portfolio) | Structured learning, practical QA assignments, ProtoShop testing and Jira/Trello test management |
-| [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | POM-based UI scenarios and Postman/Newman API automation |
-| [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | Data-driven login testing with Playwright Test |
-| [BolunBD — Postman API & Security Testing](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | Black-box HTTP/API testing, response-header review and defect reporting |
+| [Demo Web Shop — Playwright & API Automation](https://github.com/jobaelhaquearif/DemoWebShop-Playwright-API-Automation) | Playwright UI automation, Page Object Model, Postman/Newman API tests and GitHub Actions CI |
+| [BolunBD — Postman API & Security Testing](https://github.com/jobaelhaquearif/BolunBD-SQA-Assignment) | Black-box HTTP/API testing, response-header review, negative testing and defect reporting |
+| [Playwright POM — Sauce Demo](https://github.com/jobaelhaquearif/Playwright_POM_CLI_MD_JOBAEL_HAQUE) | JavaScript-based UI automation and reusable Page Object Model |
+| [SQA Learning Journey & Practice Portfolio](https://github.com/jobaelhaquearif/SQA-Learning-Journey-and-Practice-Portfolio) | Test design, Jira/Trello workflows, practical QA exercises and evidence-based reporting |
+| [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform) | Synthetic payment workflows, reconciliation scenarios, QA gates and operations dashboard |
 
-## Fintech & Payment Operations Projects
+## Technology Stack
 
-| Project | What it demonstrates |
-|---|---|
-| [Fintech Core Reconciliation & SQA Platform](https://github.com/jobaelhaquearif/Fintech-Core-Recon-and-SQA-Platform) | Synthetic payment workflows, 3-way reconciliation, automated QA gates and operations dashboard |
-| [CMS vs Back Office Reconciliation](https://github.com/jobaelhaquearif/cms-backoffice-reconciliation) | Browser-based Excel reconciliation and mismatch reporting; fork attribution is retained in the repository |
-| [Fintech Operations Checklist](https://github.com/jobaelhaquearif/Fintech-Ops-Checklist) | Demonstration checklist for settlement, reconciliation and dispute operations |
-
-## Additional Creative Engineering
-
-- [Procedural Neon Creature — Canvas Animation](https://github.com/jobaelhaquearif/canvas-animations): an interactive HTML5 Canvas and JavaScript experiment using forward kinematics and inverse-kinematics leg movement.
-
-## Technology
-
-JavaScript · Node.js · Playwright · Selenium · Postman · Newman · Jira · Trello · Python · Java · Git · GitHub · Allure
+**Automation:** Playwright · Selenium WebDriver · JavaScript · Node.js  
+**API:** Postman · Newman · REST API testing  
+**QA & Delivery:** Jira · Trello · Allure · GitHub Actions · CI/CD  
+**Supporting Tools:** Git · GitHub · Python · Excel
 
 ## Current Focus
 
-- Building maintainable UI and API automation frameworks.
-- Strengthening test design, regression coverage and defect reporting.
-- Improving test evidence, traceability and release-risk communication.
-- Applying quality engineering practices to fintech and payment workflows.
+- Developing maintainable web and API automation frameworks.
+- Improving test architecture, assertions, test data management and negative coverage.
+- Integrating automated checks into CI/CD pipelines.
+- Producing clear test reports, traceability and actionable defect evidence.
+- Applying quality engineering practices to fintech and payment-related workflows.
+
+## Professional Principles
+
+- Validate requirements and acceptance criteria before testing.
+- Prioritize risk and business impact.
+- Keep test data synthetic and secrets out of source control.
+- Distinguish verified execution results from historical or illustrative evidence.
+- Prefer maintainable, repeatable automation over brittle scripts.
 
 ---
 
-<p align="center"><em>Reliable software is built through clear requirements, risk-based testing, trustworthy evidence and continuous improvement.</em></p>
+<p align="center"><em>Quality is measurable when testing is repeatable, evidence is trustworthy, and feedback reaches the team early.</em></p>
